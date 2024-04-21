@@ -7,9 +7,9 @@ This project aims to classify kidney disease using machine learning techniques. 
 # Table of Contents
 
 1. [Home](#home)
-2. [Overview](#overview)
-3. [Dataset](#dataset)
-4. [Installation](#installation)
+2. [Overview](https://github.com/aiman3/Kidney-Disease-Classification/wiki/Overview)
+3. [Dataset](https://github.com/aiman3/Kidney-Disease-Classification/wiki/Dataset)
+4. [Installation](https://github.com/aiman3/Kidney-Disease-Classification/wiki/Installation)
 
 ## Home
 - Welcome to our project!
