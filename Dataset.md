@@ -1,0 +1,2 @@
+# Dataset
+The dataset used for this project contains clinical features and laboratory test results of patients, along with their corresponding CKD status (positive or negative). The dataset is not included in this repository due to privacy and licensing restrictions. However, you can obtain a similar dataset from [data] and preprocess it according to the instructions in the code.
